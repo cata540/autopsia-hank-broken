@@ -1,0 +1,1219 @@
+[
+ {
+  "cap": "0. Arranque",
+  "texto": "Agosto de 2001. En un hospital de Estados Unidos muere un hombre que en México nunca fue presidente, nunca fue dueño declarado de un banco, y que en papeles solo cobró sueldos de funcionario. Cuando lo entierran, su familia ya vale miles de millones de dólares.",
+  "archivo": "voz/p000.wav",
+  "dur": 14.571833,
+  "inicio": 0,
+  "frases": [
+   {
+    "t": "Agosto de 2001.",
+    "a": 0,
+    "b": 1.177
+   },
+   {
+    "t": "En un hospital de Estados Unidos muere un hombre que en México nunca fue presidente, nunca fue dueño declarado de un banco, y que en papeles solo cobró sueldos de funcionario.",
+    "a": 1.577,
+    "b": 10.392
+   },
+   {
+    "t": "Cuando lo entierran, su familia ya vale miles de millones de dólares.",
+    "a": 10.752,
+    "b": 14.252
+   }
+  ]
+ },
+ {
+  "cap": "0. Arranque",
+  "texto": "Hay tres versiones de cómo pasó esto. La primera dice que fue un genio de los negocios que supo moverse mejor que nadie. La segunda dice que el dinero público y el privado nunca estuvieron separados. La tercera, la que casi nadie quiere repetir en voz alta, lo pone cerca del narcotráfico y de un asesinato que su propio hijo nunca llegó a explicar del todo. Vamos a probar las tres contra los documentos.",
+  "archivo": "voz/p001.wav",
+  "dur": 22.308708,
+  "inicio": 14.572,
+  "frases": [
+   {
+    "t": "Hay tres versiones de cómo pasó esto.",
+    "a": 0,
+    "b": 1.976
+   },
+   {
+    "t": "La primera dice que fue un genio de los negocios que supo moverse mejor que nadie.",
+    "a": 2.276,
+    "b": 6.056
+   },
+   {
+    "t": "La segunda dice que el dinero público y el privado nunca estuvieron separados.",
+    "a": 6.416,
+    "b": 10.385
+   },
+   {
+    "t": "La tercera, la que casi nadie quiere repetir en voz alta, lo pone cerca del narcotráfico y de un asesinato que su propio hijo nunca llegó a explicar del todo.",
+    "a": 10.645,
+    "b": 19.225
+   },
+   {
+    "t": "Vamos a probar las tres contra los documentos.",
+    "a": 19.645,
+    "b": 21.989
+   }
+  ]
+ },
+ {
+  "cap": "0. Arranque",
+  "texto": "Se llamaba Carlos Hank González. Le decían \"el Profesor\".",
+  "archivo": "voz/p002.wav",
+  "dur": 3.774542,
+  "inicio": 36.881,
+  "frases": [
+   {
+    "t": "Se llamaba Carlos Hank González.",
+    "a": 0,
+    "b": 1.826
+   },
+   {
+    "t": "Le decían \"el Profesor\".",
+    "a": 2.226,
+    "b": 3.455
+   }
+  ]
+ },
+ {
+  "cap": "0. Arranque",
+  "texto": "Nació en 1927 en Santiago Tianguistenco, Estado de México. Estudió en la Escuela Normal de Toluca y se hizo maestro rural en Atlacomulco, el mismo pueblo que durante décadas exportó gobernadores y secretarios a la política mexicana. Con un sueldo de maestro no se compra una fortuna de 4.600 millones de dólares.",
+  "archivo": "voz/p003.wav",
+  "dur": 18.844208,
+  "inicio": 40.655,
+  "frases": [
+   {
+    "t": "Nació en 1927 en Santiago Tianguistenco, Estado de México.",
+    "a": 0,
+    "b": 4.415
+   },
+   {
+    "t": "Estudió en la Escuela Normal de Toluca y se hizo maestro rural en Atlacomulco, el mismo pueblo que durante décadas exportó gobernadores y secretarios a la política mexicana.",
+    "a": 4.715,
+    "b": 13.489
+   },
+   {
+    "t": "Con un sueldo de maestro no se compra una fortuna de 4.600 millones de dólares.",
+    "a": 13.849,
+    "b": 18.524
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Hank empezó donde empieza casi todo político de su generación en México: en la oficina de un municipio. Fue tesorero del ayuntamiento de Toluca y, en 1955, con apenas 28 años, su presidente municipal. En 1958 llegó a diputado federal. Para 1969, con 42 años, ya era gobernador del Estado de México.",
+  "archivo": "voz/p004.wav",
+  "dur": 22.940042,
+  "inicio": 59.499,
+  "frases": [
+   {
+    "t": "Hank empezó donde empieza casi todo político de su generación en México: en la oficina de un municipio.",
+    "a": 0,
+    "b": 5.461
+   },
+   {
+    "t": "Fue tesorero del ayuntamiento de Toluca y, en 1955, con apenas 28 años, su presidente municipal.",
+    "a": 5.761,
+    "b": 13.156
+   },
+   {
+    "t": "En 1958 llegó a diputado federal.",
+    "a": 13.516,
+    "b": 16.795
+   },
+   {
+    "t": "Para 1969, con 42 años, ya era gobernador del Estado de México.",
+    "a": 17.195,
+    "b": 22.62
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Aquí está el primer dato para recordar: en esa época un gobernador mexicano cobraba un sueldo oficial modesto, fijado por ley. Guarda ese dato, porque va a importar.",
+  "archivo": "voz/p005.wav",
+  "dur": 9.632979,
+  "inicio": 82.439,
+  "frases": [
+   {
+    "t": "Aquí está el primer dato para recordar: en esa época un gobernador mexicano cobraba un sueldo oficial modesto, fijado por ley.",
+    "a": 0,
+    "b": 6.972
+   },
+   {
+    "t": "Guarda ese dato, porque va a importar.",
+    "a": 7.272,
+    "b": 9.313
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Hank venía de Atlacomulco, un municipio pequeño del Estado de México que durante más de medio siglo exportó gobernadores, secretarios de Estado y hasta presidentes a la política nacional. A ese grupo de políticos salidos del mismo pueblo, con las mismas escuelas y los mismos padrinos, la prensa mexicana lo bautizó \"el Grupo Atlacomulco\". Hank no fue uno más del grupo: con el tiempo se convirtió en uno de sus nombres más fuertes, el que después repartía cargos, créditos y favores a los demás.",
+  "archivo": "voz/p006.wav",
+  "dur": 27.739292,
+  "inicio": 92.072,
+  "frases": [
+   {
+    "t": "Hank venía de Atlacomulco, un municipio pequeño del Estado de México que durante más de medio siglo exportó gobernadores, secretarios de Estado y hasta presidentes a la política nacional.",
+    "a": 0,
+    "b": 10.147
+   },
+   {
+    "t": "A ese grupo de políticos salidos del mismo pueblo, con las mismas escuelas y los mismos padrinos, la prensa mexicana lo bautizó \"el Grupo Atlacomulco\".",
+    "a": 10.447,
+    "b": 18.49
+   },
+   {
+    "t": "Hank no fue uno más del grupo: con el tiempo se convirtió en uno de sus nombres más fuertes, el que después repartía cargos, créditos y favores a los demás.",
+    "a": 18.85,
+    "b": 27.419
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Si esta historia de política y dinero mezclados te está pareciendo tan turbia como creo, este es el momento: suscríbete y activa la campanita, porque lo que viene ahora es todavía más grande.",
+  "archivo": "voz/p007.wav",
+  "dur": 10.549667,
+  "inicio": 119.812,
+  "frases": [
+   {
+    "t": "Si esta historia de política y dinero mezclados te está pareciendo tan turbia como creo, este es el momento: suscríbete y activa la campanita, porque lo que viene ahora es todavía más grande.",
+    "a": 0,
+    "b": 10.23
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Como gobernador impulsó carreteras, hospitales y, sobre todo, contratos de obra pública. Y aquí aparece algo que sus biografías oficiales rara vez subrayan: antes de dejar el cargo, Hank ya tenía participación en empresas de construcción y en negocios agropecuarios que, documentadamente, trabajaron para el propio gobierno estatal que él dirigía. Un gobernador no puede ser al mismo tiempo juez y parte del contrato. Eso, en papeles de la época, se llama conflicto de interés. No hace falta inventar nada más: basta con poner el sueldo oficial al lado del patrimonio que empezó a acumular esos mismos años.",
+  "archivo": "voz/p008.wav",
+  "dur": 34.660167,
+  "inicio": 130.361,
+  "frases": [
+   {
+    "t": "Como gobernador impulsó carreteras, hospitales y, sobre todo, contratos de obra pública.",
+    "a": 0,
+    "b": 5.322
+   },
+   {
+    "t": "Y aquí aparece algo que sus biografías oficiales rara vez subrayan: antes de dejar el cargo, Hank ya tenía participación en empresas de construcción y en negocios agropecuarios que, documentadamente, trabajaron para el propio gobierno estatal que él dirigía.",
+    "a": 5.622,
+    "b": 19.388
+   },
+   {
+    "t": "Un gobernador no puede ser al mismo tiempo juez y parte del contrato.",
+    "a": 19.748,
+    "b": 23.286
+   },
+   {
+    "t": "Eso, en papeles de la época, se llama conflicto de interés.",
+    "a": 23.546,
+    "b": 26.998
+   },
+   {
+    "t": "No hace falta inventar nada más: basta con poner el sueldo oficial al lado del patrimonio que empezó a acumular esos mismos años.",
+    "a": 27.418,
+    "b": 34.34
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "La familia siempre ha respondido lo mismo cuando se le pregunta por esto: que Hank fue, sobre todo, un gestor eficaz, que impulsó infraestructura real, carreteras que todavía se usan, hospitales que todavía funcionan, y que confundir buena gestión con corrupción es injusto con su memoria. Es la versión que repiten sus defensores. Guárdala también, porque va a volver a aparecer.",
+  "archivo": "voz/p009.wav",
+  "dur": 22.060458,
+  "inicio": 165.021,
+  "frases": [
+   {
+    "t": "La familia siempre ha respondido lo mismo cuando se le pregunta por esto: que Hank fue, sobre todo, un gestor eficaz, que impulsó infraestructura real, carreteras que todavía se usan, hospitales que todavía funcionan, y que confundir buena gestión con corrupción es injusto con su memoria.",
+    "a": 0,
+    "b": 16.407
+   },
+   {
+    "t": "Es la versión que repiten sus defensores.",
+    "a": 16.707,
+    "b": 18.736
+   },
+   {
+    "t": "Guárdala también, porque va a volver a aparecer.",
+    "a": 19.096,
+    "b": 21.74
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "En 1976 el presidente José López Portillo lo nombró regente del entonces Departamento del Distrito Federal: el cargo que hoy equivaldría a gobernar la Ciudad de México, pero sin pasar por las urnas. Hank gobernó la capital hasta 1982, los seis años en los que la red del Metro se expandió con varias líneas nuevas y la ciudad multiplicó su obra pública. De nuevo el mismo patrón: más gobierno, más contratos, más empresas de la órbita familiar trabajando en esos mismos contratos.",
+  "archivo": "voz/p010.wav",
+  "dur": 29.654458,
+  "inicio": 187.082,
+  "frases": [
+   {
+    "t": "En 1976 el presidente José López Portillo lo nombró regente del entonces Departamento del Distrito Federal: el cargo que hoy equivaldría a gobernar la Ciudad de México, pero sin pasar por las urnas.",
+    "a": 0,
+    "b": 12.114
+   },
+   {
+    "t": "Hank gobernó la capital hasta 1982, los seis años en los que la red del Metro se expandió con varias líneas nuevas y la ciudad multiplicó su obra pública.",
+    "a": 12.414,
+    "b": 21.349
+   },
+   {
+    "t": "De nuevo el mismo patrón: más gobierno, más contratos, más empresas de la órbita familiar trabajando en esos mismos contratos.",
+    "a": 21.709,
+    "b": 29.334
+   }
+  ]
+ },
+ {
+  "cap": "1. De la tiza al despacho",
+  "texto": "Ahí nació la frase con la que se le conoce hasta hoy, dicha a un periodista cuando ya era regente: \"Un político pobre es un pobre político.\" No es un rumor de pasillo: aparece documentada en su obituario del New York Times y la han repetido columnistas mexicanos durante veinticinco años. No significa que robara. Significa que, para Hank, la riqueza y el poder público no eran incompatibles. Eran, de hecho, la misma cosa.",
+  "archivo": "voz/p011.wav",
+  "dur": 26.040167,
+  "inicio": 216.736,
+  "frases": [
+   {
+    "t": "Ahí nació la frase con la que se le conoce hasta hoy, dicha a un periodista cuando ya era regente: \"Un político pobre es un pobre político.\" No es un rumor de pasillo: aparece documentada en su obituario del New York Times y la han repetido columnistas mexicanos durante veinticinco años.",
+    "a": 0,
+    "b": 16.533
+   },
+   {
+    "t": "No significa que robara.",
+    "a": 16.833,
+    "b": 18.208
+   },
+   {
+    "t": "Significa que, para Hank, la riqueza y el poder público no eran incompatibles.",
+    "a": 18.608,
+    "b": 23.438
+   },
+   {
+    "t": "Eran, de hecho, la misma cosa.",
+    "a": 23.698,
+    "b": 25.87
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "Empecemos por la teoría más amable, la que la propia familia siempre ha defendido: que todo esto se construyó con negocios legales, bien gestionados, en sectores que un político con contactos puede entender mejor que nadie: el campo, la ganadería, los hoteles, la construcción y, más tarde, la banca.",
+  "archivo": "voz/p012.wav",
+  "dur": 18.108083,
+  "inicio": 242.777,
+  "frases": [
+   {
+    "t": "Empecemos por la teoría más amable, la que la propia familia siempre ha defendido: que todo esto se construyó con negocios legales, bien gestionados, en sectores que un político con contactos puede entender mejor que nadie: el campo, la ganadería, los hoteles, la construcción y, más tarde, la banca.",
+    "a": 0,
+    "b": 17.788
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "Hank se convirtió en consuegro de Roberto González Barrera, el empresario que fundó Gruma y Maseca, la harina de maíz que está en buena parte de las cocinas de México, y que además era dueño del banco Banorte. Al casarse sus hijos entre sí, las dos familias quedaron entrelazadas en los mismos negocios: agroindustria por un lado, banca por el otro.",
+  "archivo": "voz/p013.wav",
+  "dur": 19.061958,
+  "inicio": 260.885,
+  "frases": [
+   {
+    "t": "Hank se convirtió en consuegro de Roberto González Barrera, el empresario que fundó Gruma y Maseca, la harina de maíz que está en buena parte de las cocinas de México, y que además era dueño del banco Banorte.",
+    "a": 0,
+    "b": 10.855
+   },
+   {
+    "t": "Al casarse sus hijos entre sí, las dos familias quedaron entrelazadas en los mismos negocios: agroindustria por un lado, banca por el otro.",
+    "a": 11.155,
+    "b": 18.742
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "Uno de los hijos de Hank, Carlos Hank Rhon, fundó su propia financiera, Grupo Financiero Interacciones, y construyó alrededor de ella un grupo diversificado llamado Grupo Hermes: agroindustria, inmobiliaria, hotelería, infraestructura. La fusión con Banorte se anunció en octubre de 2014 y tardó meses en cerrarse entre reguladores bancarios, accionistas y una ronda de tensiones internas que llegó a la prensa financiera mexicana. Cuando por fin se cerró, Carlos Hank Rhon pasó a controlar cerca del 70% de las acciones del grupo combinado, y su hijo quedó como la cara pública del banco desde enero de 2015, presidiendo uno de los bancos más grandes de México.",
+  "archivo": "voz/p014.wav",
+  "dur": 39.466958,
+  "inicio": 279.947,
+  "frases": [
+   {
+    "t": "Uno de los hijos de Hank, Carlos Hank Rhon, fundó su propia financiera, Grupo Financiero Interacciones, y construyó alrededor de ella un grupo diversificado llamado Grupo Hermes: agroindustria, inmobiliaria, hotelería, infraestructura.",
+    "a": 0,
+    "b": 14.049
+   },
+   {
+    "t": "La fusión con Banorte se anunció en octubre de 2014 y tardó meses en cerrarse entre reguladores bancarios, accionistas y una ronda de tensiones internas que llegó a la prensa financiera mexicana.",
+    "a": 14.349,
+    "b": 24.861
+   },
+   {
+    "t": "Cuando por fin se cerró, Carlos Hank Rhon pasó a controlar cerca del 70% de las acciones del grupo combinado, y su hijo quedó como la cara pública del banco desde enero de 2015, presidiendo uno de los bancos más grandes de México.",
+    "a": 25.221,
+    "b": 39.147
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "En la última lista de Forbes México, de 2026, la familia Hank aparece en el sexto lugar de los multimillonarios del país, con una fortuna de 4.600 millones de dólares. Un año antes eran 4.000 millones. Cinco años antes, apenas 1.450 millones. El crecimiento es real, está documentado, y en parte se explica con decisiones empresariales normales: diversificación, fusiones bancarias, buena gestión de activos heredados.",
+  "archivo": "voz/p015.wav",
+  "dur": 28.093958,
+  "inicio": 319.414,
+  "frases": [
+   {
+    "t": "En la última lista de Forbes México, de 2026, la familia Hank aparece en el sexto lugar de los multimillonarios del país, con una fortuna de 4.600 millones de dólares.",
+    "a": 0,
+    "b": 10.725
+   },
+   {
+    "t": "Un año antes eran 4.000 millones.",
+    "a": 11.025,
+    "b": 13.123
+   },
+   {
+    "t": "Cinco años antes, apenas 1.450 millones.",
+    "a": 13.523,
+    "b": 17.194
+   },
+   {
+    "t": "El crecimiento es real, está documentado, y en parte se explica con decisiones empresariales normales: diversificación, fusiones bancarias, buena gestión de activos heredados.",
+    "a": 17.593,
+    "b": 27.774
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "Y hay otro negocio, menos financiero y más visible, que la familia también construyó desde cero: el deporte y el entretenimiento. Otro de los hijos, Jorge Hank Rhon, levantó alrededor del histórico Hipódromo de Agua Caliente, en Tijuana, un imperio de casinos y apuestas deportivas que durante años fue el más grande de México. En el Estado de México, el nombre Hank quedó puesto, literalmente, en un estadio de fútbol, que durante años llevó el nombre del propio gobernador que ayudó a construirlo con dinero público. Un maestro de pueblo que termina con su nombre en un estadio y un banco con su apellido en la presidencia: hasta aquí, todo se puede explicar con negocios, política y buenas conexiones.",
+  "archivo": "voz/p016.wav",
+  "dur": 39.209708,
+  "inicio": 347.507,
+  "frases": [
+   {
+    "t": "Y hay otro negocio, menos financiero y más visible, que la familia también construyó desde cero: el deporte y el entretenimiento.",
+    "a": 0,
+    "b": 7.165
+   },
+   {
+    "t": "Otro de los hijos, Jorge Hank Rhon, levantó alrededor del histórico Hipódromo de Agua Caliente, en Tijuana, un imperio de casinos y apuestas deportivas que durante años fue el más grande de México.",
+    "a": 7.465,
+    "b": 17.959
+   },
+   {
+    "t": "En el Estado de México, el nombre Hank quedó puesto, literalmente, en un estadio de fútbol, que durante años llevó el nombre del propio gobernador que ayudó a construirlo con dinero público.",
+    "a": 18.319,
+    "b": 28.806
+   },
+   {
+    "t": "Un maestro de pueblo que termina con su nombre en un estadio y un banco con su apellido en la presidencia: hasta aquí, todo se puede explicar con negocios, política y buenas conexiones.",
+    "a": 29.066,
+    "b": 38.89
+   }
+  ]
+ },
+ {
+  "cap": "2. El imperio que sí se puede explicar",
+  "texto": "Si la historia terminara aquí, sería la biografía de un maestro de pueblo que hizo dinastía con inteligencia de negocios. El problema es que hay un segundo documento, uno que el propio gobierno de Estados Unidos trató de enterrar.",
+  "archivo": "voz/p017.wav",
+  "dur": 12.066417,
+  "inicio": 386.717,
+  "frases": [
+   {
+    "t": "Si la historia terminara aquí, sería la biografía de un maestro de pueblo que hizo dinastía con inteligencia de negocios.",
+    "a": 0,
+    "b": 6.241
+   },
+   {
+    "t": "El problema es que hay un segundo documento, uno que el propio gobierno de Estados Unidos trató de enterrar.",
+    "a": 6.541,
+    "b": 11.746
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "A finales de 1997, un organismo del gobierno estadounidense llamado Centro Nacional de Inteligencia sobre Drogas, el NDIC, redactó un reporte interno. En ese reporte, investigadores de varias agencias escribieron que Carlos Hank González y sus hijos Carlos y Jorge representaban, en sus palabras, una amenaza seria de narcotráfico y lavado de dinero para Estados Unidos. El documento los vinculaba, por nombre, con capos como Félix Gallardo, los hermanos Arellano Félix y \"El Mayo\" Zambada.",
+  "archivo": "voz/p018.wav",
+  "dur": 29.904458,
+  "inicio": 398.784,
+  "frases": [
+   {
+    "t": "A finales de 1997, un organismo del gobierno estadounidense llamado Centro Nacional de Inteligencia sobre Drogas, el NDIC, redactó un reporte interno.",
+    "a": 0,
+    "b": 9.829
+   },
+   {
+    "t": "En ese reporte, investigadores de varias agencias escribieron que Carlos Hank González y sus hijos Carlos y Jorge representaban, en sus palabras, una amenaza seria de narcotráfico y lavado de dinero para Estados Unidos.",
+    "a": 10.129,
+    "b": 22.137
+   },
+   {
+    "t": "El documento los vinculaba, por nombre, con capos como Félix Gallardo, los hermanos Arellano Félix y \"El Mayo\" Zambada.",
+    "a": 22.497,
+    "b": 29.584
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "El reporte se filtró a la prensa en 1999, y fue el Washington Post el primero en publicar sus detalles en Estados Unidos. Años después, periodistas mexicanos le pusieron nombre a esa investigación: \"Operación Tigre Blanco\". El propio NDIC salió a decir que el borrador se había difundido sin autorización y que estaba, literalmente, fuera del área de competencia de quien lo escribió. Es decir: ni siquiera el organismo que lo redactó quiso respaldarlo públicamente. La familia Hank lo negó entonces y lo sigue negando ahora. Nunca hubo una acusación formal contra Carlos Hank González. Nunca fue detenido, nunca fue juzgado, nunca hubo una sentencia.",
+  "archivo": "voz/p019.wav",
+  "dur": 37.658875,
+  "inicio": 428.688,
+  "frases": [
+   {
+    "t": "El reporte se filtró a la prensa en 1999, y fue el Washington Post el primero en publicar sus detalles en Estados Unidos.",
+    "a": 0,
+    "b": 7.406
+   },
+   {
+    "t": "Años después, periodistas mexicanos le pusieron nombre a esa investigación: \"Operación Tigre Blanco\".",
+    "a": 7.706,
+    "b": 13.116
+   },
+   {
+    "t": "El propio NDIC salió a decir que el borrador se había difundido sin autorización y que estaba, literalmente, fuera del área de competencia de quien lo escribió.",
+    "a": 13.476,
+    "b": 21.889
+   },
+   {
+    "t": "Es decir: ni siquiera el organismo que lo redactó quiso respaldarlo públicamente.",
+    "a": 22.149,
+    "b": 26.364
+   },
+   {
+    "t": "La familia Hank lo negó entonces y lo sigue negando ahora.",
+    "a": 26.784,
+    "b": 29.694
+   },
+   {
+    "t": "Nunca hubo una acusación formal contra Carlos Hank González.",
+    "a": 29.994,
+    "b": 32.901
+   },
+   {
+    "t": "Nunca fue detenido, nunca fue juzgado, nunca hubo una sentencia.",
+    "a": 33.261,
+    "b": 37.339
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "Aquí hace falta ser exactos, porque es la parte donde más se exagera en internet: un informe filtrado y sin confirmar no es una condena. Es una sospecha de alto nivel, escrita por investigadores serios, que nunca se probó en un tribunal. Eso no la borra, pero tampoco la convierte en un hecho. Se queda donde debe quedarse: como acusación sin probar.",
+  "archivo": "voz/p020.wav",
+  "dur": 19.945208,
+  "inicio": 466.347,
+  "frases": [
+   {
+    "t": "Aquí hace falta ser exactos, porque es la parte donde más se exagera en internet: un informe filtrado y sin confirmar no es una condena.",
+    "a": 0,
+    "b": 7.481
+   },
+   {
+    "t": "Es una sospecha de alto nivel, escrita por investigadores serios, que nunca se probó en un tribunal.",
+    "a": 7.781,
+    "b": 13.048
+   },
+   {
+    "t": "Eso no la borra, pero tampoco la convierte en un hecho.",
+    "a": 13.408,
+    "b": 16.391
+   },
+   {
+    "t": "Se queda donde debe quedarse: como acusación sin probar.",
+    "a": 16.651,
+    "b": 19.625
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "Conviene también separar dos cosas que en internet se mezclan constantemente: que un documento de inteligencia mencione un nombre no es lo mismo que una investigación judicial que termina en cargos. México y Estados Unidos tienen, entre ambos, decenas de informes de inteligencia con nombres de empresarios y políticos que nunca llegaron a pisar un juzgado. El caso Hank es, hasta donde hay papeles públicos, uno más de esa lista: grave en lo que insinúa, débil en lo que prueba.",
+  "archivo": "voz/p021.wav",
+  "dur": 26.28225,
+  "inicio": 486.292,
+  "frases": [
+   {
+    "t": "Conviene también separar dos cosas que en internet se mezclan constantemente: que un documento de inteligencia mencione un nombre no es lo mismo que una investigación judicial que termina en cargos.",
+    "a": 0,
+    "b": 9.804
+   },
+   {
+    "t": "México y Estados Unidos tienen, entre ambos, decenas de informes de inteligencia con nombres de empresarios y políticos que nunca llegaron a pisar un juzgado.",
+    "a": 10.104,
+    "b": 18.42
+   },
+   {
+    "t": "El caso Hank es, hasta donde hay papeles públicos, uno más de esa lista: grave en lo que insinúa, débil en lo que prueba.",
+    "a": 18.78,
+    "b": 25.962
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "Lo que sí es un hecho es la fecha: 1997, el mismo año en que Hank, ya mayor, ocupaba todavía cargos de confianza en el gobierno federal. El reporte no le costó el puesto. Siguió en la vida pública hasta prácticamente el final de su vida.",
+  "archivo": "voz/p022.wav",
+  "dur": 15.067333,
+  "inicio": 512.574,
+  "frases": [
+   {
+    "t": "Lo que sí es un hecho es la fecha: 1997, el mismo año en que Hank, ya mayor, ocupaba todavía cargos de confianza en el gobierno federal.",
+    "a": 0,
+    "b": 9.197
+   },
+   {
+    "t": "El reporte no le costó el puesto.",
+    "a": 9.497,
+    "b": 11.103
+   },
+   {
+    "t": "Siguió en la vida pública hasta prácticamente el final de su vida.",
+    "a": 11.463,
+    "b": 14.747
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "Cuando la noticia del informe salió en la prensa estadounidense, en 1999, la respuesta oficial de la familia fue inmediata: lo llamaron una campaña de desprestigio, impulsada por rivales políticos y empresariales que querían frenar su influencia creciente en la banca mexicana. Insistieron en que ningún juez, ni en México ni en Estados Unidos, había encontrado jamás pruebas suficientes para abrirles una causa. Y en eso, hasta hoy, tienen razón: ninguna corte lo ha contradicho.",
+  "archivo": "voz/p023.wav",
+  "dur": 28.420333,
+  "inicio": 527.642,
+  "frases": [
+   {
+    "t": "Cuando la noticia del informe salió en la prensa estadounidense, en 1999, la respuesta oficial de la familia fue inmediata: lo llamaron una campaña de desprestigio, impulsada por rivales políticos y empresariales que querían frenar su influencia creciente en la banca mexicana.",
+    "a": 0,
+    "b": 16.027
+   },
+   {
+    "t": "Insistieron en que ningún juez, ni en México ni en Estados Unidos, había encontrado jamás pruebas suficientes para abrirles una causa.",
+    "a": 16.327,
+    "b": 23.504
+   },
+   {
+    "t": "Y en eso, hasta hoy, tienen razón: ninguna corte lo ha contradicho.",
+    "a": 23.864,
+    "b": 28.1
+   }
+  ]
+ },
+ {
+  "cap": "3. El informe que se filtró",
+  "texto": "Vamos ya por la mitad de esta autopsia, y todavía queda la parte más oscura de las tres. Suscríbete y activa la campanita antes de seguir, para no perderte el resto de esta serie.",
+  "archivo": "voz/p024.wav",
+  "dur": 9.97075,
+  "inicio": 556.062,
+  "frases": [
+   {
+    "t": "Vamos ya por la mitad de esta autopsia, y todavía queda la parte más oscura de las tres.",
+    "a": 0,
+    "b": 4.553
+   },
+   {
+    "t": "Suscríbete y activa la campanita antes de seguir, para no perderte el resto de esta serie.",
+    "a": 4.853,
+    "b": 9.651
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "Si la teoría del narcotráfico es la más citada, hay otra historia, menos conocida fuera de México, que es todavía más oscura porque sí terminó con condenas.",
+  "archivo": "voz/p025.wav",
+  "dur": 9.01775,
+  "inicio": 566.033,
+  "frases": [
+   {
+    "t": "Si la teoría del narcotráfico es la más citada, hay otra historia, menos conocida fuera de México, que es todavía más oscura porque sí terminó con condenas.",
+    "a": 0,
+    "b": 8.698
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "Jorge Hank Rhon, otro de los hijos de Carlos Hank González, construyó su propio imperio en Tijuana alrededor del Hipódromo de Agua Caliente, un recinto que desde los años veinte había sido sinónimo de apuestas y de dinero fácil en la frontera. Hank Rhon lo adquirió, lo modernizó y levantó alrededor de él una cadena de casinos y centros de apuestas deportivas que llegó a extenderse por buena parte de México; años más tarde, entre 2004 y 2007, llegaría también a ser presidente municipal de Tijuana. Pero en abril de 1988, cuando todavía era solo empresario, un periodista llamado Héctor Félix Miranda, cofundador del semanario Zeta de Tijuana y famoso por sus columnas críticas contra el poder local, columnas que varias veces habían señalado directamente al propio hipódromo, fue asesinado a tiros en su coche.",
+  "archivo": "voz/p026.wav",
+  "dur": 47.213208,
+  "inicio": 575.051,
+  "frases": [
+   {
+    "t": "Jorge Hank Rhon, otro de los hijos de Carlos Hank González, construyó su propio imperio en Tijuana alrededor del Hipódromo de Agua Caliente, un recinto que desde los años veinte había sido sinónimo de apuestas y de dinero fácil en la frontera.",
+    "a": 0,
+    "b": 12.647
+   },
+   {
+    "t": "Hank Rhon lo adquirió, lo modernizó y levantó alrededor de él una cadena de casinos y centros de apuestas deportivas que llegó a extenderse por buena parte de México; años más tarde, entre 2004 y 2007, llegaría también a ser presidente municipal de Tijuana.",
+    "a": 12.947,
+    "b": 27.9
+   },
+   {
+    "t": "Pero en abril de 1988, cuando todavía era solo empresario, un periodista llamado Héctor Félix Miranda, cofundador del semanario Zeta de Tijuana y famoso por sus columnas críticas contra el poder local, columnas que varias veces habían señalado directamente al propio hipódromo, fue asesinado a tiros en su coche.",
+    "a": 28.26,
+    "b": 46.893
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "La investigación llevó hasta dos hombres: José Antonio Vera Palestina, un ex policía que trabajaba como escolta en el hipódromo de Hank Rhon, y otro guardia del mismo lugar. Ambos fueron condenados por el asesinato. Las fuentes varían entre 25 y 27 años de cárcel, pero coinciden en algo: los culpables materiales trabajaban para Jorge Hank Rhon.",
+  "archivo": "voz/p027.wav",
+  "dur": 20.372458,
+  "inicio": 622.264,
+  "frases": [
+   {
+    "t": "La investigación llevó hasta dos hombres: José Antonio Vera Palestina, un ex policía que trabajaba como escolta en el hipódromo de Hank Rhon, y otro guardia del mismo lugar.",
+    "a": 0,
+    "b": 9.143
+   },
+   {
+    "t": "Ambos fueron condenados por el asesinato.",
+    "a": 9.443,
+    "b": 11.573
+   },
+   {
+    "t": "Las fuentes varían entre 25 y 27 años de cárcel, pero coinciden en algo: los culpables materiales trabajaban para Jorge Hank Rhon.",
+    "a": 11.973,
+    "b": 20.052
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "El cofundador de Zeta, Jesús Blancornelas, escribió públicamente, años después, que Hank Rhon o su allegado más cercano habían dado la orden. Jorge Hank Rhon fue investigado. Nunca fue acusado formalmente por este crimen. Nunca fue condenado. Lo ha negado siempre, en público y en entrevistas. Y aquí viene el dato que más indigna a quienes siguen el caso: cuando Vera Palestina salió de prisión, Jorge Hank Rhon lo volvió a contratar como jefe de su seguridad personal. Murió en diciembre de 2023, todavía sin que nadie señalara, con una sentencia de por medio, quién dio la orden.",
+  "archivo": "voz/p028.wav",
+  "dur": 34.909667,
+  "inicio": 642.636,
+  "frases": [
+   {
+    "t": "El cofundador de Zeta, Jesús Blancornelas, escribió públicamente, años después, que Hank Rhon o su allegado más cercano habían dado la orden.",
+    "a": 0,
+    "b": 8.611
+   },
+   {
+    "t": "Jorge Hank Rhon fue investigado.",
+    "a": 8.911,
+    "b": 10.595
+   },
+   {
+    "t": "Nunca fue acusado formalmente por este crimen.",
+    "a": 10.995,
+    "b": 13.531
+   },
+   {
+    "t": "Nunca fue condenado.",
+    "a": 13.791,
+    "b": 14.963
+   },
+   {
+    "t": "Lo ha negado siempre, en público y en entrevistas.",
+    "a": 15.363,
+    "b": 18.185
+   },
+   {
+    "t": "Y aquí viene el dato que más indigna a quienes siguen el caso: cuando Vera Palestina salió de prisión, Jorge Hank Rhon lo volvió a contratar como jefe de su seguridad personal.",
+    "a": 18.485,
+    "b": 27.251
+   },
+   {
+    "t": "Murió en diciembre de 2023, todavía sin que nadie señalara, con una sentencia de por medio, quién dio la orden.",
+    "a": 27.611,
+    "b": 34.59
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "Esta es la teoría más delicada de las tres, y hay que decirla con la misma frialdad con la que se dice un parte médico: lo probado es que los ejecutores trabajaban para Hank Rhon. Lo no probado, nunca, es que él diera la orden. Zeta sigue pidiendo que el caso se reabra. La Comisión Interamericana de Derechos Humanos se ha involucrado. Y el caso, treinta y siete años después, sigue abierto.",
+  "archivo": "voz/p029.wav",
+  "dur": 22.613042,
+  "inicio": 677.546,
+  "frases": [
+   {
+    "t": "Esta es la teoría más delicada de las tres, y hay que decirla con la misma frialdad con la que se dice un parte médico: lo probado es que los ejecutores trabajaban para Hank Rhon.",
+    "a": 0,
+    "b": 9.324
+   },
+   {
+    "t": "Lo no probado, nunca, es que él diera la orden.",
+    "a": 9.624,
+    "b": 12.316
+   },
+   {
+    "t": "Zeta sigue pidiendo que el caso se reabra.",
+    "a": 12.676,
+    "b": 15.014
+   },
+   {
+    "t": "La Comisión Interamericana de Derechos Humanos se ha involucrado.",
+    "a": 15.274,
+    "b": 18.423
+   },
+   {
+    "t": "Y el caso, treinta y siete años después, sigue abierto.",
+    "a": 18.843,
+    "b": 22.293
+   }
+  ]
+ },
+ {
+  "cap": "4. El hijo, el hipódromo y el periodista",
+  "texto": "La versión de Jorge Hank Rhon, repetida en entrevistas durante más de tres décadas, es siempre la misma: que él también fue víctima de esa historia, que nunca conoció la orden de matar a nadie, y que recontratar a Vera Palestina al salir de prisión fue, según él, un gesto de lealtad hacia un empleado que ya había pagado su condena, no una confesión encubierta. Ningún tribunal ha dicho lo contrario. Tampoco ningún tribunal lo ha exonerado del todo: el caso sigue, oficialmente, sin un autor intelectual identificado por sentencia.",
+  "archivo": "voz/p030.wav",
+  "dur": 29.956708,
+  "inicio": 700.159,
+  "frases": [
+   {
+    "t": "La versión de Jorge Hank Rhon, repetida en entrevistas durante más de tres décadas, es siempre la misma: que él también fue víctima de esa historia, que nunca conoció la orden de matar a nadie, y que recontratar a Vera Palestina al salir de prisión fue, según él, un gesto de lealtad hacia un empleado que ya había pagado su condena, no una confesión encubierta.",
+    "a": 0,
+    "b": 19.42
+   },
+   {
+    "t": "Ningún tribunal ha dicho lo contrario.",
+    "a": 19.72,
+    "b": 21.565
+   },
+   {
+    "t": "Tampoco ningún tribunal lo ha exonerado del todo: el caso sigue, oficialmente, sin un autor intelectual identificado por sentencia.",
+    "a": 21.965,
+    "b": 29.637
+   }
+  ]
+ },
+ {
+  "cap": "5. El giro que no encaja",
+  "texto": "Vuelve al dato que pedimos recordar: el sueldo de gobernador. Entre 1969 y 1975, Hank cobró ese sueldo oficial. En esos mismos años, sus empresas ya ganaban obra pública del gobierno que él encabezaba. Eso no necesita un informe filtrado de Estados Unidos ni una condena en Tijuana. Está en el patrón más simple y más aburrido de la corrupción política latinoamericana: contratista y gobierno en la misma mesa familiar.",
+  "archivo": "voz/p031.wav",
+  "dur": 25.789542,
+  "inicio": 730.116,
+  "frases": [
+   {
+    "t": "Vuelve al dato que pedimos recordar: el sueldo de gobernador.",
+    "a": 0,
+    "b": 3.132
+   },
+   {
+    "t": "Entre 1969 y 1975, Hank cobró ese sueldo oficial.",
+    "a": 3.432,
+    "b": 8.534
+   },
+   {
+    "t": "En esos mismos años, sus empresas ya ganaban obra pública del gobierno que él encabezaba.",
+    "a": 8.894,
+    "b": 13.714
+   },
+   {
+    "t": "Eso no necesita un informe filtrado de Estados Unidos ni una condena en Tijuana.",
+    "a": 13.974,
+    "b": 17.84
+   },
+   {
+    "t": "Está en el patrón más simple y más aburrido de la corrupción política latinoamericana: contratista y gobierno en la misma mesa familiar.",
+    "a": 18.26,
+    "b": 25.47
+   }
+  ]
+ },
+ {
+  "cap": "5. El giro que no encaja",
+  "texto": "Por eso la pregunta correcta no es \"¿Hank traficó droga?\" ni \"¿Hank mandó matar a un periodista?\". Esas preguntas, con lo que hay hoy, no tienen una respuesta probada. La pregunta que sí se puede contestar con documentos es más incómoda todavía: ¿puede un funcionario público, con un sueldo fijado por ley, construir en paralelo un imperio empresarial sin que el Estado y el negocio familiar se mezclen? En el caso de Carlos Hank González, la respuesta documentada es que no se mezclaron por accidente. Se mezclaron todo el tiempo, de forma visible, durante casi treinta años de cargos públicos.",
+  "archivo": "voz/p032.wav",
+  "dur": 32.971292,
+  "inicio": 755.905,
+  "frases": [
+   {
+    "t": "Por eso la pregunta correcta no es \"¿Hank traficó droga?\" ni \"¿Hank mandó matar a un periodista?\".",
+    "a": 0,
+    "b": 4.556
+   },
+   {
+    "t": "Esas preguntas, con lo que hay hoy, no tienen una respuesta probada.",
+    "a": 4.856,
+    "b": 8.468
+   },
+   {
+    "t": "La pregunta que sí se puede contestar con documentos es más incómoda todavía: ¿puede un funcionario público, con un sueldo fijado por ley, construir en paralelo un imperio empresarial sin que el Estado y el negocio familiar se mezclen?",
+    "a": 8.828,
+    "b": 21.526
+   },
+   {
+    "t": "En el caso de Carlos Hank González, la respuesta documentada es que no se mezclaron por accidente.",
+    "a": 22.006,
+    "b": 27.049
+   },
+   {
+    "t": "Se mezclaron todo el tiempo, de forma visible, durante casi treinta años de cargos públicos.",
+    "a": 27.469,
+    "b": 32.651
+   }
+  ]
+ },
+ {
+  "cap": "6. Y no pasó nada",
+  "texto": "Después del reporte filtrado de 1997, Carlos Hank González no perdió ningún cargo por ello. Siguió siendo una de las figuras más influyentes del PRI hasta los últimos años de su vida. Pasó sus últimos meses en Estados Unidos, el mismo país cuyo gobierno había escrito el informe que lo señalaba, recibiendo tratamiento para el cáncer de próstata que finalmente lo mató, el 11 de agosto de 2001.",
+  "archivo": "voz/p033.wav",
+  "dur": 23.922083,
+  "inicio": 788.876,
+  "frases": [
+   {
+    "t": "Después del reporte filtrado de 1997, Carlos Hank González no perdió ningún cargo por ello.",
+    "a": 0,
+    "b": 6.307
+   },
+   {
+    "t": "Siguió siendo una de las figuras más influyentes del PRI hasta los últimos años de su vida.",
+    "a": 6.607,
+    "b": 11.264
+   },
+   {
+    "t": "Pasó sus últimos meses en Estados Unidos, el mismo país cuyo gobierno había escrito el informe que lo señalaba, recibiendo tratamiento para el cáncer de próstata que finalmente lo mató, el 11 de agosto de 2001.",
+    "a": 11.624,
+    "b": 23.602
+   }
+  ]
+ },
+ {
+  "cap": "6. Y no pasó nada",
+  "texto": "No hubo juicio. No hubo cargos. No hubo una sola sentencia judicial contra él en toda su vida. Murió como murió casi toda su generación política: como \"el Profesor\", el estadista que convirtió un sueldo de maestro en la base de una de las mayores fortunas de México, con un informe de inteligencia extranjero guardado en un cajón y nunca convertido en una acusación formal.",
+  "archivo": "voz/p034.wav",
+  "dur": 20.527333,
+  "inicio": 812.799,
+  "frases": [
+   {
+    "t": "No hubo juicio.",
+    "a": 0,
+    "b": 0.911
+   },
+   {
+    "t": "No hubo cargos.",
+    "a": 1.311,
+    "b": 2.237
+   },
+   {
+    "t": "No hubo una sola sentencia judicial contra él en toda su vida.",
+    "a": 2.637,
+    "b": 5.728
+   },
+   {
+    "t": "Murió como murió casi toda su generación política: como \"el Profesor\", el estadista que convirtió un sueldo de maestro en la base de una de las mayores fortunas de México, con un informe de inteligencia extranjero guardado en un cajón y nunca convertido en una acusación formal.",
+    "a": 5.988,
+    "b": 20.207
+   }
+  ]
+ },
+ {
+  "cap": "6. Y no pasó nada",
+  "texto": "Tampoco perdió, nunca, su peso dentro del propio PRI. Hasta el final de su vida se le siguió consultando en decisiones de candidaturas y gobierno, el mismo trato que llevaba recibiendo desde los años sesenta. El Grupo Atlacomulco al que pertenecía no se apagó con su muerte: siguió colocando gobernadores del Estado de México una generación tras otra, casi sin interrupción, durante décadas.",
+  "archivo": "voz/p035.wav",
+  "dur": 22.759208,
+  "inicio": 833.326,
+  "frases": [
+   {
+    "t": "Tampoco perdió, nunca, su peso dentro del propio PRI.",
+    "a": 0,
+    "b": 3.55
+   },
+   {
+    "t": "Hasta el final de su vida se le siguió consultando en decisiones de candidaturas y gobierno, el mismo trato que llevaba recibiendo desde los años sesenta.",
+    "a": 3.85,
+    "b": 11.425
+   },
+   {
+    "t": "El Grupo Atlacomulco al que pertenecía no se apagó con su muerte: siguió colocando gobernadores del Estado de México una generación tras otra, casi sin interrupción, durante décadas.",
+    "a": 11.785,
+    "b": 22.439
+   }
+  ]
+ },
+ {
+  "cap": "6. Y no pasó nada",
+  "texto": "Para entender lo que significó este patrón, piensa en la escala: un maestro rural que llega a gobernar, primero un municipio, después un estado con más de diez millones de habitantes, después la capital del país, y que durante todo ese camino nunca deja de tener, al mismo tiempo, negocios privados que crecen al ritmo de cada nuevo cargo. No es una anécdota aislada. Es el mismo guion repetido, cargo tras cargo, durante casi medio siglo.",
+  "archivo": "voz/p036.wav",
+  "dur": 25.531708,
+  "inicio": 856.085,
+  "frases": [
+   {
+    "t": "Para entender lo que significó este patrón, piensa en la escala: un maestro rural que llega a gobernar, primero un municipio, después un estado con más de diez millones de habitantes, después la capital del país, y que durante todo ese camino nunca deja de tener, al mismo tiempo, negocios privados que crecen al ritmo de cada nuevo cargo.",
+    "a": 0,
+    "b": 18.716
+   },
+   {
+    "t": "No es una anécdota aislada.",
+    "a": 19.016,
+    "b": 20.509
+   },
+   {
+    "t": "Es el mismo guion repetido, cargo tras cargo, durante casi medio siglo.",
+    "a": 20.909,
+    "b": 25.212
+   }
+  ]
+ },
+ {
+  "cap": "7. Las grietas de hoy",
+  "texto": "Casi veinticinco años después de su muerte, la familia sigue en el centro del dinero y del poder mexicanos. Carlos Hank Rhon, su hijo, controla Grupo Hermes y buena parte de Banorte. El nieto que lleva su nombre preside ese mismo banco desde 2015. La fortuna familiar, según Forbes México, pasó de 1.450 millones de dólares en 2020 a 4.600 millones en 2026: una familia que hoy figura entre las seis más ricas del país.",
+  "archivo": "voz/p037.wav",
+  "dur": 27.076458,
+  "inicio": 881.617,
+  "frases": [
+   {
+    "t": "Casi veinticinco años después de su muerte, la familia sigue en el centro del dinero y del poder mexicanos.",
+    "a": 0,
+    "b": 5.387
+   },
+   {
+    "t": "Carlos Hank Rhon, su hijo, controla Grupo Hermes y buena parte de Banorte.",
+    "a": 5.687,
+    "b": 9.882
+   },
+   {
+    "t": "El nieto que lleva su nombre preside ese mismo banco desde 2015.",
+    "a": 10.242,
+    "b": 13.899
+   },
+   {
+    "t": "La fortuna familiar, según Forbes México, pasó de 1.450 millones de dólares en 2020 a 4.600 millones en 2026: una familia que hoy figura entre las seis más ricas del país.",
+    "a": 14.159,
+    "b": 26.756
+   }
+  ]
+ },
+ {
+  "cap": "7. Las grietas de hoy",
+  "texto": "Jorge Hank Rhon llegó, además, a ser presidente municipal de Tijuana entre 2004 y 2007, y décadas después sigue activo en la política de Baja California, incluso como candidato a gobernador. A lo largo de su carrera también ha sido acusado, nunca condenado, de lavado de dinero, posesión de armas sin licencia y tráfico de animales exóticos. Son acusaciones, no sentencias, y así hay que tratarlas. El caso de Héctor Félix Miranda sigue abierto, sin autor intelectual condenado, treinta y siete años después. Y el informe del NDIC de 1997 sigue siendo, para quien lo busca, un documento desclasificado que cualquiera puede leer, con acusaciones serias que nunca llegaron a un tribunal.",
+  "archivo": "voz/p038.wav",
+  "dur": 41.285208,
+  "inicio": 908.693,
+  "frases": [
+   {
+    "t": "Jorge Hank Rhon llegó, además, a ser presidente municipal de Tijuana entre 2004 y 2007, y décadas después sigue activo en la política de Baja California, incluso como candidato a gobernador.",
+    "a": 0,
+    "b": 11.49
+   },
+   {
+    "t": "A lo largo de su carrera también ha sido acusado, nunca condenado, de lavado de dinero, posesión de armas sin licencia y tráfico de animales exóticos.",
+    "a": 11.79,
+    "b": 19.917
+   },
+   {
+    "t": "Son acusaciones, no sentencias, y así hay que tratarlas.",
+    "a": 20.277,
+    "b": 23.692
+   },
+   {
+    "t": "El caso de Héctor Félix Miranda sigue abierto, sin autor intelectual condenado, treinta y siete años después.",
+    "a": 23.952,
+    "b": 29.887
+   },
+   {
+    "t": "Y el informe del NDIC de 1997 sigue siendo, para quien lo busca, un documento desclasificado que cualquiera puede leer, con acusaciones serias que nunca llegaron a un tribunal.",
+    "a": 30.307,
+    "b": 40.965
+   }
+  ]
+ },
+ {
+  "cap": "7. Las grietas de hoy",
+  "texto": "Y el propio Grupo Atlacomulco, la red política de la que Hank fue una de las piezas más fuertes, siguió dando gobernadores y hasta un presidente: Enrique Peña Nieto, gobernador del Estado de México y después presidente de México entre 2012 y 2018, salió exactamente de esa misma cantera política. La fórmula que ayudó a construir Carlos Hank González, poder local, lealtades de por vida, negocio privado al lado del cargo público, le sobrevivió más de dos décadas.",
+  "archivo": "voz/p039.wav",
+  "dur": 27.72725,
+  "inicio": 949.978,
+  "frases": [
+   {
+    "t": "Y el propio Grupo Atlacomulco, la red política de la que Hank fue una de las piezas más fuertes, siguió dando gobernadores y hasta un presidente: Enrique Peña Nieto, gobernador del Estado de México y después presidente de México entre 2012 y 2018, salió exactamente de esa misma cantera política.",
+    "a": 0,
+    "b": 17.649
+   },
+   {
+    "t": "La fórmula que ayudó a construir Carlos Hank González, poder local, lealtades de por vida, negocio privado al lado del cargo público, le sobrevivió más de dos décadas.",
+    "a": 17.949,
+    "b": 27.407
+   }
+  ]
+ },
+ {
+  "cap": "7. Las grietas de hoy",
+  "texto": "Hoy, cuando algún medio mexicano le pregunta directamente a Carlos Hank Rhon por el pasado de su padre, la respuesta de la familia sigue siendo la misma de siempre: que se trata de un prócer de la política mexicana, señalado por rivales que nunca pudieron probar nada ante un juez, y que la fortuna de hoy es el resultado de generaciones de trabajo empresarial legítimo. Es, otra vez, la versión de los defensores. Los documentos que hemos repasado aquí no la contradicen del todo, pero tampoco la confirman del todo.",
+  "archivo": "voz/p040.wav",
+  "dur": 28.167208,
+  "inicio": 977.706,
+  "frases": [
+   {
+    "t": "Hoy, cuando algún medio mexicano le pregunta directamente a Carlos Hank Rhon por el pasado de su padre, la respuesta de la familia sigue siendo la misma de siempre: que se trata de un prócer de la política mexicana, señalado por rivales que nunca pudieron probar nada ante un juez, y que la fortuna de hoy es el resultado de generaciones de trabajo empresarial legítimo.",
+    "a": 0,
+    "b": 19.154
+   },
+   {
+    "t": "Es, otra vez, la versión de los defensores.",
+    "a": 19.454,
+    "b": 22.141
+   },
+   {
+    "t": "Los documentos que hemos repasado aquí no la contradicen del todo, pero tampoco la confirman del todo.",
+    "a": 22.501,
+    "b": 27.847
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Primera teoría, los negocios lícitos: documentada. La familia construyó, de forma real y rastreable, un grupo financiero e industrial legítimo que hoy vale miles de millones. Eso no se inventa.",
+  "archivo": "voz/p041.wav",
+  "dur": 12.136,
+  "inicio": 1005.873,
+  "frases": [
+   {
+    "t": "Primera teoría, los negocios lícitos: documentada.",
+    "a": 0,
+    "b": 3.259
+   },
+   {
+    "t": "La familia construyó, de forma real y rastreable, un grupo financiero e industrial legítimo que hoy vale miles de millones.",
+    "a": 3.659,
+    "b": 10.339
+   },
+   {
+    "t": "Eso no se inventa.",
+    "a": 10.699,
+    "b": 11.816
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Segunda teoría, el vínculo con el narcotráfico: se dice, nunca se probó. Un informe filtrado de una agencia estadounidense, desautorizado por la propia agencia, con acusaciones serias que jamás llegaron a un tribunal mexicano ni estadounidense.",
+  "archivo": "voz/p042.wav",
+  "dur": 14.299792,
+  "inicio": 1018.009,
+  "frases": [
+   {
+    "t": "Segunda teoría, el vínculo con el narcotráfico: se dice, nunca se probó.",
+    "a": 0,
+    "b": 4.639
+   },
+   {
+    "t": "Un informe filtrado de una agencia estadounidense, desautorizado por la propia agencia, con acusaciones serias que jamás llegaron a un tribunal mexicano ni estadounidense.",
+    "a": 4.939,
+    "b": 13.98
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Tercera teoría, la más delicada: en el caso del asesinato de Héctor Félix Miranda, lo documentado es la condena a dos hombres que trabajaban para Jorge Hank Rhon. Lo que nunca se probó, ni se probará ya con una sentencia, es si él dio la orden.",
+  "archivo": "voz/p043.wav",
+  "dur": 14.143083,
+  "inicio": 1032.309,
+  "frases": [
+   {
+    "t": "Tercera teoría, la más delicada: en el caso del asesinato de Héctor Félix Miranda, lo documentado es la condena a dos hombres que trabajaban para Jorge Hank Rhon.",
+    "a": 0,
+    "b": 9.191
+   },
+   {
+    "t": "Lo que nunca se probó, ni se probará ya con una sentencia, es si él dio la orden.",
+    "a": 9.491,
+    "b": 13.823
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Y hay una cuarta certeza, la más simple de las cuatro, la que no necesita ningún informe de inteligencia para sostenerse: un gobernador con sueldo fijado por ley no debería tener, al mismo tiempo, empresas ganando los contratos de su propio gobierno. Esa mezcla, sin necesidad de narcotráfico ni de asesinatos, ya explica buena parte de cómo un maestro rural terminó siendo el patriarca de una de las seis fortunas más grandes de México.",
+  "archivo": "voz/p044.wav",
+  "dur": 24.917,
+  "inicio": 1046.452,
+  "frases": [
+   {
+    "t": "Y hay una cuarta certeza, la más simple de las cuatro, la que no necesita ningún informe de inteligencia para sostenerse: un gobernador con sueldo fijado por ley no debería tener, al mismo tiempo, empresas ganando los contratos de su propio gobierno.",
+    "a": 0,
+    "b": 14.028
+   },
+   {
+    "t": "Esa mezcla, sin necesidad de narcotráfico ni de asesinatos, ya explica buena parte de cómo un maestro rural terminó siendo el patriarca de una de las seis fortunas más grandes de México.",
+    "a": 14.328,
+    "b": 24.597
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Lo curioso, y lo que hace a esta historia distinta de otras autopsias empresariales, es que aquí no hubo una sola quiebra que investigar. No hubo un banco que cerrara de la noche a la mañana ni un fraude que estallara en los periódicos. El imperio Hank nunca se cayó. Sigue en pie, sigue creciendo, y sigue presidiendo uno de los bancos más grandes de México casi cien años después de que el primer Hank entrara a dar clases en una escuela rural de Atlacomulco. A veces la autopsia no es de un cadáver: es de un sistema que sigue vivo y que nadie se atrevió nunca a cerrar del todo.",
+  "archivo": "voz/p045.wav",
+  "dur": 31.169708,
+  "inicio": 1071.369,
+  "frases": [
+   {
+    "t": "Lo curioso, y lo que hace a esta historia distinta de otras autopsias empresariales, es que aquí no hubo una sola quiebra que investigar.",
+    "a": 0,
+    "b": 6.917
+   },
+   {
+    "t": "No hubo un banco que cerrara de la noche a la mañana ni un fraude que estallara en los periódicos.",
+    "a": 7.217,
+    "b": 11.404
+   },
+   {
+    "t": "El imperio Hank nunca se cayó.",
+    "a": 11.764,
+    "b": 13.431
+   },
+   {
+    "t": "Sigue en pie, sigue creciendo, y sigue presidiendo uno de los bancos más grandes de México casi cien años después de que el primer Hank entrara a dar clases en una escuela rural de Atlacomulco.",
+    "a": 13.831,
+    "b": 24.266
+   },
+   {
+    "t": "A veces la autopsia no es de un cadáver: es de un sistema que sigue vivo y que nadie se atrevió nunca a cerrar del todo.",
+    "a": 24.686,
+    "b": 30.85
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Carlos Hank González nunca fue condenado por nada. Tampoco nunca llegó a explicar, con papeles, de dónde salió exactamente el primer millón. ¿Tú crees que se puede construir una fortuna de 4.600 millones de dólares sin mezclar nunca el cargo público con el negocio privado? Dilo en los comentarios.",
+  "archivo": "voz/p046.wav",
+  "dur": 18.211,
+  "inicio": 1102.539,
+  "frases": [
+   {
+    "t": "Carlos Hank González nunca fue condenado por nada.",
+    "a": 0,
+    "b": 2.728
+   },
+   {
+    "t": "Tampoco nunca llegó a explicar, con papeles, de dónde salió exactamente el primer millón.",
+    "a": 3.027,
+    "b": 7.99
+   },
+   {
+    "t": "¿Tú crees que se puede construir una fortuna de 4.600 millones de dólares sin mezclar nunca el cargo público con el negocio privado?",
+    "a": 8.35,
+    "b": 16.062
+   },
+   {
+    "t": "Dilo en los comentarios.",
+    "a": 16.542,
+    "b": 17.891
+   }
+  ]
+ },
+ {
+  "cap": "8. El veredicto",
+  "texto": "Suscríbete y activa la campanita para que te llegue la siguiente autopsia en cuanto la publiquemos: la próxima semana, otro imperio que tampoco se cayó solo.",
+  "archivo": "voz/p047.wav",
+  "dur": 8.541417,
+  "inicio": 1120.75,
+  "frases": [
+   {
+    "t": "Suscríbete y activa la campanita para que te llegue la siguiente autopsia en cuanto la publiquemos: la próxima semana, otro imperio que tampoco se cayó solo.",
+    "a": 0,
+    "b": 8.221
+   }
+  ]
+ }
+]

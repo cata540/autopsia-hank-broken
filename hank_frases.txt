@@ -1,0 +1,205 @@
+== 0.0 ==
+  [0] Agosto de 2001.
+  [1] En un hospital de Estados Unidos muere un hombre que en México nunca fue presidente, nunca fue dueño declarado
+  [2] Cuando lo entierran, su familia ya vale miles de millones de dólares.
+== 0.1 ==
+  [0] Hay tres versiones de cómo pasó esto.
+  [1] La primera dice que fue un genio de los negocios que supo moverse mejor que nadie.
+  [2] La segunda dice que el dinero público y el privado nunca estuvieron separados.
+  [3] La tercera, la que casi nadie quiere repetir en voz alta, lo pone cerca del narcotráfico y de un asesinato que
+  [4] Vamos a probar las tres contra los documentos.
+== 0.2 ==
+  [0] Se llamaba Carlos Hank González.
+  [1] Le decían "el Profesor".
+== 0.3 ==
+  [0] Nació en 1927 en Santiago Tianguistenco, Estado de México.
+  [1] Estudió en la Escuela Normal de Toluca y se hizo maestro rural en Atlacomulco, el mismo pueblo que durante déc
+  [2] Con un sueldo de maestro no se compra una fortuna de 4.600 millones de dólares.
+== 1.0 ==
+  [0] Hank empezó donde empieza casi todo político de su generación en México: en la oficina de un municipio.
+  [1] Fue tesorero del ayuntamiento de Toluca y, en 1955, con apenas 28 años, su presidente municipal.
+  [2] En 1958 llegó a diputado federal.
+  [3] Para 1969, con 42 años, ya era gobernador del Estado de México.
+== 1.1 ==
+  [0] Aquí está el primer dato para recordar: en esa época un gobernador mexicano cobraba un sueldo oficial modesto,
+  [1] Guarda ese dato, porque va a importar.
+== 1.2 ==
+  [0] Hank venía de Atlacomulco, un municipio pequeño del Estado de México que durante más de medio siglo exportó go
+  [1] A ese grupo de políticos salidos del mismo pueblo, con las mismas escuelas y los mismos padrinos, la prensa me
+  [2] Hank no fue uno más del grupo: con el tiempo se convirtió en uno de sus nombres más fuertes, el que después re
+== 1.3 ==
+  [0] Si esta historia de política y dinero mezclados te está pareciendo tan turbia como creo, este es el momento: s
+== 1.4 ==
+  [0] Como gobernador impulsó carreteras, hospitales y, sobre todo, contratos de obra pública.
+  [1] Y aquí aparece algo que sus biografías oficiales rara vez subrayan: antes de dejar el cargo, Hank ya tenía par
+  [2] Un gobernador no puede ser al mismo tiempo juez y parte del contrato.
+  [3] Eso, en papeles de la época, se llama conflicto de interés.
+  [4] No hace falta inventar nada más: basta con poner el sueldo oficial al lado del patrimonio que empezó a acumula
+== 1.5 ==
+  [0] La familia siempre ha respondido lo mismo cuando se le pregunta por esto: que Hank fue, sobre todo, un gestor 
+  [1] Es la versión que repiten sus defensores.
+  [2] Guárdala también, porque va a volver a aparecer.
+== 1.6 ==
+  [0] En 1976 el presidente José López Portillo lo nombró regente del entonces Departamento del Distrito Federal: el
+  [1] Hank gobernó la capital hasta 1982, los seis años en los que la red del Metro se expandió con varias líneas nu
+  [2] De nuevo el mismo patrón: más gobierno, más contratos, más empresas de la órbita familiar trabajando en esos m
+== 1.7 ==
+  [0] Ahí nació la frase con la que se le conoce hasta hoy, dicha a un periodista cuando ya era regente: "Un polític
+  [1] No significa que robara.
+  [2] Significa que, para Hank, la riqueza y el poder público no eran incompatibles.
+  [3] Eran, de hecho, la misma cosa.
+== 2.0 ==
+  [0] Empecemos por la teoría más amable, la que la propia familia siempre ha defendido: que todo esto se construyó 
+== 2.1 ==
+  [0] Hank se convirtió en consuegro de Roberto González Barrera, el empresario que fundó Gruma y Maseca, la harina 
+  [1] Al casarse sus hijos entre sí, las dos familias quedaron entrelazadas en los mismos negocios: agroindustria po
+== 2.2 ==
+  [0] Uno de los hijos de Hank, Carlos Hank Rhon, fundó su propia financiera, Grupo Financiero Interacciones, y cons
+  [1] La fusión con Banorte se anunció en octubre de 2014 y tardó meses en cerrarse entre reguladores bancarios, acc
+  [2] Cuando por fin se cerró, Carlos Hank Rhon pasó a controlar cerca del 70% de las acciones del grupo combinado, 
+== 2.3 ==
+  [0] En la última lista de Forbes México, de 2026, la familia Hank aparece en el sexto lugar de los multimillonario
+  [1] Un año antes eran 4.000 millones.
+  [2] Cinco años antes, apenas 1.450 millones.
+  [3] El crecimiento es real, está documentado, y en parte se explica con decisiones empresariales normales: diversi
+== 2.4 ==
+  [0] Y hay otro negocio, menos financiero y más visible, que la familia también construyó desde cero: el deporte y 
+  [1] Otro de los hijos, Jorge Hank Rhon, levantó alrededor del histórico Hipódromo de Agua Caliente, en Tijuana, un
+  [2] En el Estado de México, el nombre Hank quedó puesto, literalmente, en un estadio de fútbol, que durante años l
+  [3] Un maestro de pueblo que termina con su nombre en un estadio y un banco con su apellido en la presidencia: has
+== 2.5 ==
+  [0] Si la historia terminara aquí, sería la biografía de un maestro de pueblo que hizo dinastía con inteligencia d
+  [1] El problema es que hay un segundo documento, uno que el propio gobierno de Estados Unidos trató de enterrar.
+== 3.0 ==
+  [0] A finales de 1997, un organismo del gobierno estadounidense llamado Centro Nacional de Inteligencia sobre Drog
+  [1] En ese reporte, investigadores de varias agencias escribieron que Carlos Hank González y sus hijos Carlos y Jo
+  [2] El documento los vinculaba, por nombre, con capos como Félix Gallardo, los hermanos Arellano Félix y "El Mayo"
+== 3.1 ==
+  [0] El reporte se filtró a la prensa en 1999, y fue el Washington Post el primero en publicar sus detalles en Esta
+  [1] Años después, periodistas mexicanos le pusieron nombre a esa investigación: "Operación Tigre Blanco".
+  [2] El propio NDIC salió a decir que el borrador se había difundido sin autorización y que estaba, literalmente, f
+  [3] Es decir: ni siquiera el organismo que lo redactó quiso respaldarlo públicamente.
+  [4] La familia Hank lo negó entonces y lo sigue negando ahora.
+  [5] Nunca hubo una acusación formal contra Carlos Hank González.
+  [6] Nunca fue detenido, nunca fue juzgado, nunca hubo una sentencia.
+== 3.2 ==
+  [0] Aquí hace falta ser exactos, porque es la parte donde más se exagera en internet: un informe filtrado y sin co
+  [1] Es una sospecha de alto nivel, escrita por investigadores serios, que nunca se probó en un tribunal.
+  [2] Eso no la borra, pero tampoco la convierte en un hecho.
+  [3] Se queda donde debe quedarse: como acusación sin probar.
+== 3.3 ==
+  [0] Conviene también separar dos cosas que en internet se mezclan constantemente: que un documento de inteligencia
+  [1] México y Estados Unidos tienen, entre ambos, decenas de informes de inteligencia con nombres de empresarios y 
+  [2] El caso Hank es, hasta donde hay papeles públicos, uno más de esa lista: grave en lo que insinúa, débil en lo 
+== 3.4 ==
+  [0] Lo que sí es un hecho es la fecha: 1997, el mismo año en que Hank, ya mayor, ocupaba todavía cargos de confian
+  [1] El reporte no le costó el puesto.
+  [2] Siguió en la vida pública hasta prácticamente el final de su vida.
+== 3.5 ==
+  [0] Cuando la noticia del informe salió en la prensa estadounidense, en 1999, la respuesta oficial de la familia f
+  [1] Insistieron en que ningún juez, ni en México ni en Estados Unidos, había encontrado jamás pruebas suficientes 
+  [2] Y en eso, hasta hoy, tienen razón: ninguna corte lo ha contradicho.
+== 3.6 ==
+  [0] Vamos ya por la mitad de esta autopsia, y todavía queda la parte más oscura de las tres.
+  [1] Suscríbete y activa la campanita antes de seguir, para no perderte el resto de esta serie.
+== 4.0 ==
+  [0] Si la teoría del narcotráfico es la más citada, hay otra historia, menos conocida fuera de México, que es toda
+== 4.1 ==
+  [0] Jorge Hank Rhon, otro de los hijos de Carlos Hank González, construyó su propio imperio en Tijuana alrededor d
+  [1] Hank Rhon lo adquirió, lo modernizó y levantó alrededor de él una cadena de casinos y centros de apuestas depo
+  [2] Pero en abril de 1988, cuando todavía era solo empresario, un periodista llamado Héctor Félix Miranda, cofunda
+== 4.2 ==
+  [0] La investigación llevó hasta dos hombres: José Antonio Vera Palestina, un ex policía que trabajaba como escolt
+  [1] Ambos fueron condenados por el asesinato.
+  [2] Las fuentes varían entre 25 y 27 años de cárcel, pero coinciden en algo: los culpables materiales trabajaban p
+== 4.3 ==
+  [0] El cofundador de Zeta, Jesús Blancornelas, escribió públicamente, años después, que Hank Rhon o su allegado má
+  [1] Jorge Hank Rhon fue investigado.
+  [2] Nunca fue acusado formalmente por este crimen.
+  [3] Nunca fue condenado.
+  [4] Lo ha negado siempre, en público y en entrevistas.
+  [5] Y aquí viene el dato que más indigna a quienes siguen el caso: cuando Vera Palestina salió de prisión, Jorge H
+  [6] Murió en diciembre de 2023, todavía sin que nadie señalara, con una sentencia de por medio, quién dio la orden
+== 4.4 ==
+  [0] Esta es la teoría más delicada de las tres, y hay que decirla con la misma frialdad con la que se dice un part
+  [1] Lo no probado, nunca, es que él diera la orden.
+  [2] Zeta sigue pidiendo que el caso se reabra.
+  [3] La Comisión Interamericana de Derechos Humanos se ha involucrado.
+  [4] Y el caso, treinta y siete años después, sigue abierto.
+== 4.5 ==
+  [0] La versión de Jorge Hank Rhon, repetida en entrevistas durante más de tres décadas, es siempre la misma: que é
+  [1] Ningún tribunal ha dicho lo contrario.
+  [2] Tampoco ningún tribunal lo ha exonerado del todo: el caso sigue, oficialmente, sin un autor intelectual identi
+== 5.0 ==
+  [0] Vuelve al dato que pedimos recordar: el sueldo de gobernador.
+  [1] Entre 1969 y 1975, Hank cobró ese sueldo oficial.
+  [2] En esos mismos años, sus empresas ya ganaban obra pública del gobierno que él encabezaba.
+  [3] Eso no necesita un informe filtrado de Estados Unidos ni una condena en Tijuana.
+  [4] Está en el patrón más simple y más aburrido de la corrupción política latinoamericana: contratista y gobierno 
+== 5.1 ==
+  [0] Por eso la pregunta correcta no es "¿Hank traficó droga?" ni "¿Hank mandó matar a un periodista?".
+  [1] Esas preguntas, con lo que hay hoy, no tienen una respuesta probada.
+  [2] La pregunta que sí se puede contestar con documentos es más incómoda todavía: ¿puede un funcionario público, c
+  [3] En el caso de Carlos Hank González, la respuesta documentada es que no se mezclaron por accidente.
+  [4] Se mezclaron todo el tiempo, de forma visible, durante casi treinta años de cargos públicos.
+== 6.0 ==
+  [0] Después del reporte filtrado de 1997, Carlos Hank González no perdió ningún cargo por ello.
+  [1] Siguió siendo una de las figuras más influyentes del PRI hasta los últimos años de su vida.
+  [2] Pasó sus últimos meses en Estados Unidos, el mismo país cuyo gobierno había escrito el informe que lo señalaba
+== 6.1 ==
+  [0] No hubo juicio.
+  [1] No hubo cargos.
+  [2] No hubo una sola sentencia judicial contra él en toda su vida.
+  [3] Murió como murió casi toda su generación política: como "el Profesor", el estadista que convirtió un sueldo de
+== 6.2 ==
+  [0] Tampoco perdió, nunca, su peso dentro del propio PRI.
+  [1] Hasta el final de su vida se le siguió consultando en decisiones de candidaturas y gobierno, el mismo trato qu
+  [2] El Grupo Atlacomulco al que pertenecía no se apagó con su muerte: siguió colocando gobernadores del Estado de 
+== 6.3 ==
+  [0] Para entender lo que significó este patrón, piensa en la escala: un maestro rural que llega a gobernar, primer
+  [1] No es una anécdota aislada.
+  [2] Es el mismo guion repetido, cargo tras cargo, durante casi medio siglo.
+== 7.0 ==
+  [0] Casi veinticinco años después de su muerte, la familia sigue en el centro del dinero y del poder mexicanos.
+  [1] Carlos Hank Rhon, su hijo, controla Grupo Hermes y buena parte de Banorte.
+  [2] El nieto que lleva su nombre preside ese mismo banco desde 2015.
+  [3] La fortuna familiar, según Forbes México, pasó de 1.450 millones de dólares en 2020 a 4.600 millones en 2026: 
+== 7.1 ==
+  [0] Jorge Hank Rhon llegó, además, a ser presidente municipal de Tijuana entre 2004 y 2007, y décadas después sigu
+  [1] A lo largo de su carrera también ha sido acusado, nunca condenado, de lavado de dinero, posesión de armas sin 
+  [2] Son acusaciones, no sentencias, y así hay que tratarlas.
+  [3] El caso de Héctor Félix Miranda sigue abierto, sin autor intelectual condenado, treinta y siete años después.
+  [4] Y el informe del NDIC de 1997 sigue siendo, para quien lo busca, un documento desclasificado que cualquiera pu
+== 7.2 ==
+  [0] Y el propio Grupo Atlacomulco, la red política de la que Hank fue una de las piezas más fuertes, siguió dando 
+  [1] La fórmula que ayudó a construir Carlos Hank González, poder local, lealtades de por vida, negocio privado al 
+== 7.3 ==
+  [0] Hoy, cuando algún medio mexicano le pregunta directamente a Carlos Hank Rhon por el pasado de su padre, la res
+  [1] Es, otra vez, la versión de los defensores.
+  [2] Los documentos que hemos repasado aquí no la contradicen del todo, pero tampoco la confirman del todo.
+== 8.0 ==
+  [0] Primera teoría, los negocios lícitos: documentada.
+  [1] La familia construyó, de forma real y rastreable, un grupo financiero e industrial legítimo que hoy vale miles
+  [2] Eso no se inventa.
+== 8.1 ==
+  [0] Segunda teoría, el vínculo con el narcotráfico: se dice, nunca se probó.
+  [1] Un informe filtrado de una agencia estadounidense, desautorizado por la propia agencia, con acusaciones serias
+== 8.2 ==
+  [0] Tercera teoría, la más delicada: en el caso del asesinato de Héctor Félix Miranda, lo documentado es la conden
+  [1] Lo que nunca se probó, ni se probará ya con una sentencia, es si él dio la orden.
+== 8.3 ==
+  [0] Y hay una cuarta certeza, la más simple de las cuatro, la que no necesita ningún informe de inteligencia para 
+  [1] Esa mezcla, sin necesidad de narcotráfico ni de asesinatos, ya explica buena parte de cómo un maestro rural te
+== 8.4 ==
+  [0] Lo curioso, y lo que hace a esta historia distinta de otras autopsias empresariales, es que aquí no hubo una s
+  [1] No hubo un banco que cerrara de la noche a la mañana ni un fraude que estallara en los periódicos.
+  [2] El imperio Hank nunca se cayó.
+  [3] Sigue en pie, sigue creciendo, y sigue presidiendo uno de los bancos más grandes de México casi cien años desp
+  [4] A veces la autopsia no es de un cadáver: es de un sistema que sigue vivo y que nadie se atrevió nunca a cerrar
+== 8.5 ==
+  [0] Carlos Hank González nunca fue condenado por nada.
+  [1] Tampoco nunca llegó a explicar, con papeles, de dónde salió exactamente el primer millón.
+  [2] ¿Tú crees que se puede construir una fortuna de 4.600 millones de dólares sin mezclar nunca el cargo público c
+  [3] Dilo en los comentarios.
+== 8.6 ==
+  [0] Suscríbete y activa la campanita para que te llegue la siguiente autopsia en cuanto la publiquemos: la próxima

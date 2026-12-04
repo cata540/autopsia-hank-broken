@@ -1,0 +1,7 @@
+*.log
+hoja*.mjs
+mezcla.m4a
+node_modules
+out
+public/fotos/hidro.jpg
+public/fotos/miners36.jpg
